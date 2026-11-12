@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+"""Build a release catalog from real ZIP assets; never modifies pack contents."""
+import argparse
+import hashlib
+import json
+import re
+import zipfile
+from pathlib import Path
+
+MAX_SIZE = 64 * 1024 * 1024
+VERSION = re.compile(r'[0-9]+\.[0-9]+\.[0-9]+')
+
+
+def build(assets, version, plan):
+    if not VERSION.fullmatch(version):
+        raise ValueError('Version must use major.minor.patch')
+    if not 1 <= len(plan) <= 100:
+        raise ValueError('Expected 1 to 100 entries')
+    ids, files, packs, sums = set(), set(), [], []
+    for item in plan:
+        pack_id, kind, filename = item['id'], item['kind'], item['filename']
+        if not re.fullmatch(r'[a-z0-9_-]{1,64}', pack_id) or pack_id in ids:
+            raise ValueError('Invalid or duplicate pack ID')
+        if kind not in ('character', 'mtp'):
+            raise ValueError('Unsupported pack kind')
+        if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,110}\.zip', filename) or filename in files:
+            raise ValueError('Invalid or duplicate ZIP filename')
+        if not VERSION.fullmatch(item['version']):
+            raise ValueError('Invalid individual pack version')
+        if not item['name'].strip() or len(item['name']) > 100:
+            raise ValueError('Invalid display name')
+        path = assets / filename
+        size = path.stat().st_size
+        if not 1 <= size <= MAX_SIZE:
+            raise ValueError(f'{filename}: size must be 1 byte to 64 MiB')
+        with zipfile.ZipFile(path) as z:
+            manifest = 'mascot.json' if kind == 'character' else 'mtp.json'
+            if manifest not in z.namelist():
+                raise ValueError(f'{filename}: missing root {manifest}')
+            if z.testzip():
+                raise ValueError(f'{filename}: damaged ZIP')
+            json.loads(z.read(manifest))
+        digest = hashlib.sha256()
+        with path.open('rb') as stream:
+            for chunk in iter(lambda: stream.read(65536), b''):
+                digest.update(chunk)
+        sha = digest.hexdigest()
+        packs.append(dict(id=pack_id, kind=kind, name=item['name'], version=item['version'],
+                          origin='official', filename=filename, sha256=sha, bytes=size))
+        sums.append(f'{sha}  {filename}\n')
+        ids.add(pack_id)
+        files.add(filename)
+    catalog = dict(schema_version=1, version=version, packs=packs)
+    (assets / 'packs.json').write_text(json.dumps(catalog, indent=2) + '\n', encoding='utf-8')
+    (assets / 'SHA256SUMS.txt').write_text(''.join(sums), encoding='utf-8')
+    return catalog
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--assets', required=True, type=Path)
+    parser.add_argument('--version', required=True)
+    parser.add_argument('--plan', type=Path, default=Path(__file__).resolve().parents[1] / 'release-plan.json')
+    args = parser.parse_args()
+    try:
+        result = build(args.assets, args.version, json.loads(args.plan.read_text(encoding='utf-8')))
+    except (ValueError, OSError, KeyError, zipfile.BadZipFile) as error:
+        parser.exit(1, f'Catalog not generated: {error}\n')
+    print(f"Generated catalog {result['version']} with {len(result['packs'])} verified ZIP assets.")
