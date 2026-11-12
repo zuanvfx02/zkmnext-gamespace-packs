@@ -37,7 +37,15 @@ def build(assets, version, plan):
         with zipfile.ZipFile(path) as z:
             manifest = 'mascot.json' if kind == 'character' else 'mtp.json'
             if manifest not in z.namelist():
-                raise ValueError(f'{filename}: missing root {manifest}')
+                if kind != 'mtp' or not z.namelist() or z.namelist()[0] != 'companion.json':
+                    raise ValueError(f'{filename}: missing root {manifest}')
+                marker = json.loads(z.read('companion.json'))
+                if marker.get('format') != 1 or marker.get('mtp') != 'mtp.zip':
+                    raise ValueError(f'{filename}: invalid companion marker')
+                expected = {'companion.json', 'mtp.zip'} | {p['file'] for p in marker['characters']}
+                if set(z.namelist()) != expected or len(z.namelist()) != len(expected):
+                    raise ValueError(f'{filename}: unexpected companion contents')
+                manifest = 'companion.json'
             if z.testzip():
                 raise ValueError(f'{filename}: damaged ZIP')
             json.loads(z.read(manifest))
