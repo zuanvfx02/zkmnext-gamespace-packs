@@ -39,3 +39,13 @@ For later releases, update `release-plan.json`, generate the catalog with the ne
 The updater accepts ZIPs up to 64 MiB, up to 100 catalog entries, and simple ASCII ZIP filenames. It checks exact release filenames, sizes, SHA-256 values, catalog schema and release tag. Every file listed in a release catalog must also be attached to that same release, including unchanged packs you wish to keep listed.
 
 This starter prepares the files; it does not create a GitHub repository, upload assets or publish a release automatically.
+
+## Companion Bundle release v1.1.0
+
+Use the separate release plan for the eight Regular/Mini and language combinations:
+
+```sh
+python3 tools/build_catalog.py --assets ../release-v1.1.0 --version 1.1.0 --plan release-plan-1.1.0.json
+```
+
+Publish tag `v1.1.0` with its eight ZIP assets and its generated catalog, checksums, license and notice. Bundle entries use kind `mtp` and require the Companion Overlay app source update. Keep v1.0.0 available separately.

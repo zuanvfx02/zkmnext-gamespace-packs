@@ -8,7 +8,21 @@ This repository contains pack documentation, release metadata and publishing too
 
 > Initial release: **v1.0.0**. The download link becomes available after the maintainer publishes that release. Until then, an unavailable release does not mean your app or local packs are broken.
 
-## Pack library
+## Companion bundles — v1.1.0
+
+The updated app supports one **Companion Bundle ZIP** containing a Regular or Mini character and 39 MTP voice dialogs for one spoken language (ID, EN, JP or CN). Import it once through **MTP Studio → Packs → IMPORT ZIP**. Mini bundles are about 5.6–5.8 MiB; Regular bundles are about 12.7–13.0 MiB.
+
+Enable the MTP plugin in a game, open the floating **M** menu and switch **CHARACTER ON**. Touches and available chat events play matching recordings. The same audio serves MTP and character reactions. **VOICE ON/OFF** and voice volume apply to both.
+
+This requires the Companion Overlay app source update. It uses the existing 2D sprite renderer and scripted dialogue; no 3D renderer or free-form AI conversation is included. A recording plays only when character ID, event and displayed text match.
+
+Bundle imports can replace matching character IDs and add dialogs. Export custom work first. Choose one preferred voice language; the most recently imported matching recording is used. Reimport old voice packs to acquire bindings, and remove old copies yourself to avoid duplicates.
+
+Move the character with its MOVE handle. It hides outside the active game, on lock/screen-off and behind GameSpace panels/previews. Its small rectangular window receives touches; the rest of the game remains outside that window. Use **CHARACTER OFF** or **HIDE** to remove it.
+
+The first ZIP entry is `companion.json`, followed by `mtp.zip` and the numbered character ZIPs it lists. Current downloads provide one character per bundle. Use MTP's importer for these bundles, rather than Virtual Character's ordinary character ZIP importer.
+
+## Separate packs — v1.0.0
 
 | ZIP asset | Type | Contents |
 | --- | --- | --- |

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "zea_chibi_companion_id",
+    "kind": "mtp",
+    "name": "ZEA Mini Companion \u00b7 ID",
+    "version": "1.1.0",
+    "filename": "ZEA-Mini-Companion-ID-1.1.0.zip"
+  },
+  {
+    "id": "zea_chibi_companion_en",
+    "kind": "mtp",
+    "name": "ZEA Mini Companion \u00b7 EN",
+    "version": "1.1.0",
+    "filename": "ZEA-Mini-Companion-EN-1.1.0.zip"
+  },
+  {
+    "id": "zea_chibi_companion_jp",
+    "kind": "mtp",
+    "name": "ZEA Mini Companion \u00b7 JP",
+    "version": "1.1.0",
+    "filename": "ZEA-Mini-Companion-JP-1.1.0.zip"
+  },
+  {
+    "id": "zea_chibi_companion_cn",
+    "kind": "mtp",
+    "name": "ZEA Mini Companion \u00b7 CN",
+    "version": "1.1.0",
+    "filename": "ZEA-Mini-Companion-CN-1.1.0.zip"
+  },
+  {
+    "id": "zea_companion_id",
+    "kind": "mtp",
+    "name": "ZEA Regular Companion \u00b7 ID",
+    "version": "1.1.0",
+    "filename": "ZEA-Regular-Companion-ID-1.1.0.zip"
+  },
+  {
+    "id": "zea_companion_en",
+    "kind": "mtp",
+    "name": "ZEA Regular Companion \u00b7 EN",
+    "version": "1.1.0",
+    "filename": "ZEA-Regular-Companion-EN-1.1.0.zip"
+  },
+  {
+    "id": "zea_companion_jp",
+    "kind": "mtp",
+    "name": "ZEA Regular Companion \u00b7 JP",
+    "version": "1.1.0",
+    "filename": "ZEA-Regular-Companion-JP-1.1.0.zip"
+  },
+  {
+    "id": "zea_companion_cn",
+    "kind": "mtp",
+    "name": "ZEA Regular Companion \u00b7 CN",
+    "version": "1.1.0",
+    "filename": "ZEA-Regular-Companion-CN-1.1.0.zip"
+  }
+]
