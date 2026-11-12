@@ -1,0 +1,44 @@
+[
+  {
+    "id": "zea",
+    "kind": "character",
+    "name": "ZEA Void",
+    "version": "1.0.0",
+    "filename": "Zea-Void-1.0.0.zip"
+  },
+  {
+    "id": "zea_chibi",
+    "kind": "character",
+    "name": "ZEA Void Mini",
+    "version": "1.0.0",
+    "filename": "Zea-Void-Mini-1.0.0.zip"
+  },
+  {
+    "id": "zea_mtp_id",
+    "kind": "mtp",
+    "name": "ZEA MTP · Indonesian",
+    "version": "1.0.0",
+    "filename": "ZEA-MTP-ID-1.0.0.zip"
+  },
+  {
+    "id": "zea_mtp_en",
+    "kind": "mtp",
+    "name": "ZEA MTP · English",
+    "version": "1.0.0",
+    "filename": "ZEA-MTP-EN-1.0.0.zip"
+  },
+  {
+    "id": "zea_mtp_jp",
+    "kind": "mtp",
+    "name": "ZEA MTP · Japanese",
+    "version": "1.0.0",
+    "filename": "ZEA-MTP-JP-1.0.0.zip"
+  },
+  {
+    "id": "zea_mtp_cn",
+    "kind": "mtp",
+    "name": "ZEA MTP · Mandarin Chinese",
+    "version": "1.0.0",
+    "filename": "ZEA-MTP-CN-1.0.0.zip"
+  }
+]
