@@ -10,6 +10,24 @@ from pathlib import Path
 
 MAX_SIZE = 64 * 1024 * 1024
 VERSION = re.compile(r'[0-9]+\.[0-9]+\.[0-9]+')
+# Pack kind -> manifest file that must sit at the ZIP root (the app detects the type from it).
+MANIFESTS = {'character': 'mascot.json', 'mtp': 'mtp.json', 'music': 'music.json', 'barrage': 'barrage.json'}
+MUSIC_FILE = re.compile(r'[a-z0-9][a-z0-9_.-]{0,80}\.(mp3|ogg|m4a|aac|flac|wav|opus)')
+
+
+def check_music(filename, z, data):
+    """Same rules as the app's music pack importer: listed tracks only, safe audio names, nothing else."""
+    tracks = data.get('tracks') or []
+    if not re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,47}', str(data.get('id', ''))) or not 1 <= len(tracks) <= 40:
+        raise ValueError(f'{filename}: music.json needs an id and 1 to 40 tracks')
+    names = {n.rsplit('/', 1)[-1].lower() for n in z.namelist() if not n.endswith('/')}
+    for t in tracks:
+        f = str(t.get('file', '')).lower()
+        if not MUSIC_FILE.fullmatch(f) or f not in names:
+            raise ValueError(f'{filename}: track file {f!r} is missing or not an allowed audio name')
+    extra = [n for n in names if n != 'music.json' and not n.endswith(('.txt', '.md')) and not MUSIC_FILE.fullmatch(n)]
+    if extra:
+        raise ValueError(f'{filename}: unexpected files {extra[:3]}')
 
 
 def build(assets, version, plan):
@@ -22,8 +40,8 @@ def build(assets, version, plan):
         pack_id, kind, filename = item['id'], item['kind'], item['filename']
         if not re.fullmatch(r'[a-z0-9_-]{1,64}', pack_id) or pack_id in ids:
             raise ValueError('Invalid or duplicate pack ID')
-        if kind not in ('character', 'mtp'):
-            raise ValueError('Unsupported pack kind')
+        if kind not in MANIFESTS:
+            raise ValueError(f'Unsupported pack kind {kind!r} (use {", ".join(MANIFESTS)})')
         if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,110}\.zip', filename) or filename in files:
             raise ValueError('Invalid or duplicate ZIP filename')
         if not VERSION.fullmatch(item['version']):
@@ -35,7 +53,7 @@ def build(assets, version, plan):
         if not 1 <= size <= MAX_SIZE:
             raise ValueError(f'{filename}: size must be 1 byte to 64 MiB')
         with zipfile.ZipFile(path) as z:
-            manifest = 'mascot.json' if kind == 'character' else 'mtp.json'
+            manifest = MANIFESTS[kind]
             if manifest not in z.namelist():
                 if kind != 'mtp' or not z.namelist() or z.namelist()[0] != 'companion.json':
                     raise ValueError(f'{filename}: missing root {manifest}')
@@ -48,7 +66,9 @@ def build(assets, version, plan):
                 manifest = 'companion.json'
             if z.testzip():
                 raise ValueError(f'{filename}: damaged ZIP')
-            json.loads(z.read(manifest))
+            data = json.loads(z.read(manifest))
+            if kind == 'music':
+                check_music(filename, z, data)
         digest = hashlib.sha256()
         with path.open('rb') as stream:
             for chunk in iter(lambda: stream.read(65536), b''):
