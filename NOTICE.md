@@ -17,7 +17,7 @@ Kokoro model repositories identify the weights as Apache-2.0; the `kokoro-onnx` 
 
 ## Software, fonts and community content
 
-The application is a separate project. Its applicable software license remains in force; this repository's noncommercial asset license does not replace the application's GPL terms.
+The application is a separate project with its own license, which remains in force; this repository's noncommercial asset license does not replace or change it.
 
 Fonts such as Oxanium retain their SIL Open Font License wherever included. Preserve their license files. No font or model is included in this repository starter.
 

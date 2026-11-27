@@ -1,33 +1,63 @@
-# ZEA Companion Overlay update
+# Installing packs
 
-## Install the app source update
+Download packs only from **[Releases](https://github.com/zuanvfx02/zkmnext-gamespace-packs/releases/latest)** → **Assets**.
+Keep each ZIP intact (do not extract it). Downloading a pack does not change an app that lacks the matching feature:
+update the app first if a menu below is missing.
 
-`GameSpaceApp_CompanionOverlay_Update.zip` is a small source update for the previously supplied `GameSpaceApp_ZE2_v43f_PackUpdates.zip` project. Extract it over that project's parent directory, keeping the `GameSpaceApp/` folder structure, then build the app using the project's normal Android/native build process. This ZIP is source code, not an installable APK. The complete updated source is supplied separately.
+## Fastest way: inside the app
 
-An existing APK does not gain the new importer or overlay just by downloading a pack.
+**Settings → Packs → Download packs** lists the official packs. Pick one (choose parts if it is split); the app downloads it,
+checks its SHA-256 and installs it. **Import ZIP** installs a pack file you already have. An **Update** pill appears when a
+newer release of an installed pack exists; **Downloads** shows what is installed, with Uninstall.
 
-## Import one character and voice language
+## Companion Bundle (character + voiced dialogs)
 
-Choose Regular or Mini and one spoken language. Each Companion Bundle installs one character and 39 shared voice clips/dialogs through a single MTP import:
+Choose Regular or Mini and **one** spoken language.
 
-1. Export your custom character/dialogs before replacing an existing character ID.
-2. Open **MTP Studio → Packs → IMPORT ZIP** and select the intact Companion Bundle ZIP.
-3. Keep MTP **Dialog voices** enabled and adjust its voice volume.
-4. Enable the MTP plugin for your game and its floating M button. Grant Android's overlay permission if required.
-5. Launch the game, open the floating **M** menu, and choose **CHARACTER ON**.
-6. Tap the character's head, body or feet; repeated taps have their own reaction. Drag the **MOVE** handle to reposition it. Use **CHARACTER OFF** or **HIDE** to remove it.
+1. Export your own character/dialogs first if you customised a character with the same ID.
+2. **MTP Studio → Packs → IMPORT ZIP**, select the Companion Bundle ZIP.
+3. Keep MTP **Dialog voices** on and set the voice volume.
+4. Turn on the MTP plugin for your game and its floating **M** button (allow display over other apps if asked).
+5. In the game, open the floating **M** menu → **CHARACTER ON**.
+6. Tap the character's head, body or feet for reactions; drag **MOVE** to reposition; **CHARACTER OFF** or **HIDE** removes it.
 
-The MTP Playback page also provides an **In-game character** switch. Normal character room and Handheld touch/chat reactions use the same imported voice bindings. Voice language changes audio; supplied dialog text remains Indonesian. These are synthetic voices and scripted dialogue, not human actors or free-form AI chat. The existing renderer supports 2D sprites; 3D models are not supported by this update.
-
-Only the small rectangular overlay window takes touches; this includes transparent space inside that rectangle. Outside touches go to the game. The character hides outside the active game, when locked/screen-off, and behind GameSpace panels/previews. Character audio stops when hidden.
-
-Old MTP ZIPs still import. Reimport previously installed voice collections to acquire event bindings, then remove unwanted earlier copies yourself. Imports add dialogs, with the existing 200-dialog total limit. Choose a preferred language; the most recently imported exact recording wins. Missing recordings stay silent. A voice must match the character ID, event and displayed sentence.
-
-## Individual bundle downloads
+Notes:
+- Voice language changes the audio; the supplied dialog text stays Indonesian.
+- Voices are synthetic text-to-speech with scripted lines, not a human actor or free-form AI chat. 2D characters only.
+- Only the character's small window takes touches; the rest of the screen stays with the game. The character hides
+  outside the game, on lock/screen-off and behind GameSpace panels.
+- Imports add dialogs (up to 200 in total). Remove older copies yourself if you reinstall.
 
 | Character | Indonesian | English | Japanese | Mandarin |
 | --- | --- | --- | --- | --- |
-| Mini (5.6–5.8 MiB each) | [ID](/workspace/gamespace_companion/release-v1.1.0/ZEA-Mini-Companion-ID-1.1.0.zip) | [EN](/workspace/gamespace_companion/release-v1.1.0/ZEA-Mini-Companion-EN-1.1.0.zip) | [JP](/workspace/gamespace_companion/release-v1.1.0/ZEA-Mini-Companion-JP-1.1.0.zip) | [CN](/workspace/gamespace_companion/release-v1.1.0/ZEA-Mini-Companion-CN-1.1.0.zip) |
-| Regular (12.7–13.0 MiB each) | [ID](/workspace/gamespace_companion/release-v1.1.0/ZEA-Regular-Companion-ID-1.1.0.zip) | [EN](/workspace/gamespace_companion/release-v1.1.0/ZEA-Regular-Companion-EN-1.1.0.zip) | [JP](/workspace/gamespace_companion/release-v1.1.0/ZEA-Regular-Companion-JP-1.1.0.zip) | [CN](/workspace/gamespace_companion/release-v1.1.0/ZEA-Regular-Companion-CN-1.1.0.zip) |
+| Mini (≈ 5.7 MiB) | `ZEA-Mini-Companion-ID-1.1.0.zip` | `ZEA-Mini-Companion-EN-1.1.0.zip` | `ZEA-Mini-Companion-JP-1.1.0.zip` | `ZEA-Mini-Companion-CN-1.1.0.zip` |
+| Regular (≈ 12.9 MiB) | `ZEA-Regular-Companion-ID-1.1.0.zip` | `ZEA-Regular-Companion-EN-1.1.0.zip` | `ZEA-Regular-Companion-JP-1.1.0.zip` | `ZEA-Regular-Companion-CN-1.1.0.zip` |
 
-The local links above are delivery links for this conversation, not public GitHub URLs. For publication, upload the eight individual ZIPs, `packs.json`, `SHA256SUMS.txt`, `LICENSE` and `NOTICE.md` as separate assets on stable release **v1.1.0** of `zuanvfx02/zkmnext-gamespace-packs`. The repository starter includes the updated release plan and catalog tool. No repository or release has been published automatically.
+## Virtual Character (v1.0.0)
+
+**Virtual Character → Packs / Archive → Import ZIP**, select `Zea-Void-1.0.0.zip` or `Zea-Void-Mini-1.0.0.zip`.
+A character with the same ID is replaced, so export your customised version first.
+
+## MTP voice (v1.0.0)
+
+**MTP Studio → Packs → Import Pack**, select one `ZEA-MTP-xx-1.0.0.zip`. Preview the clips in **Voices** and enable the
+dialogs you want. Four regular-ZEA cheer dialogs start enabled; disable them before enabling the Mini ones if you only
+want Mini's voice. These voice ZIPs play through MTP only.
+
+## Music
+
+**Settings → Packs → Download packs → Music**, or **Import ZIP** with `ZKMNEXT-Music-1.0.0.zip`. The tracks are added to
+the **Music** library (play them from the Music menu or the floating music dot). **Downloads → Uninstall** removes the
+tracks again; your own songs are never touched.
+
+## Language
+
+**Settings → Language → Download languages** lists the translations in [`Language/`](Language/README.md) with their
+translator, country, app version and how much is translated; tap **Get**. Or download a file yourself and use
+**Settings → Language → Import language**. The app checks the whole file first and changes nothing if something is wrong.
+
+## Checking that a file is official
+
+In the pack's **Official pack updates** section, **VERIFY ZIP** compares your file with the latest catalog:
+**MATCHES OFFICIAL CATALOG** = identical to the official release; **UNVERIFIED** = anything else (modified, fan-made,
+older or unlisted). See [COMMUNITY.md](COMMUNITY.md).
