@@ -5,7 +5,7 @@
     country="International"
     translator="ZuanVFX02"
     description="Official English template. Translate this file to add your language."
-    app_version="1.5.0"
+    app_version="1.5.3"
     version="1">
   <string name="app_name">GameSpace</string>
   <string name="desc_gamespace">Game mode, side panel overlay, live stats, crosshair and per-game profiles</string>
@@ -34,6 +34,8 @@
   <string name="gs_defaults_title">Default profile</string>
   <string name="gs_dock_color_accent">Accent</string>
   <string name="gs_dock_color_white">White</string>
+  <string name="gs_dock_open_tap">Tap once</string>
+  <string name="gs_dock_open_swipe2">Swipe twice</string>
   <string name="gs_edge_both">Both</string>
   <string name="gs_edge_left">Left</string>
   <string name="gs_edge_right">Right</string>
@@ -125,6 +127,7 @@
   <string name="gs_look_accent">Accent</string>
   <string name="gs_look_autohide">Auto-close panel</string>
   <string name="gs_look_dock_color">Dock color</string>
+  <string name="gs_look_dock_open">Open dock with</string>
   <string name="gs_look_edge">Dock edge</string>
   <string name="gs_look_style">Overlay style</string>
   <string name="gs_look_title">Panel look</string>
@@ -192,6 +195,7 @@
   <string name="gs_status_playing">Playing %1$s</string>
   <string name="gs_status_starting">Starting…</string>
   <string name="gs_status_watching">Watching for your games</string>
+  <string name="gs_status_watching_backend">Watching for your games (light background)</string>
   <string name="gs_style_compact">Compact panel</string>
   <string name="gs_style_cube">Energy Cube</string>
   <string name="gs_sw_off">Stopwatch off</string>
@@ -696,6 +700,7 @@
   <string name="ui_137e0f672082"> dp</string>
   <string name="ui_13c719cc64e6">Clock, FPS, device traffic, battery, duration, battery temperature</string>
   <string name="ui_146835ea0bc8">Response too large</string>
+  <string name="ui_146fc09077c0">Tap combo</string>
   <string name="ui_147944a88be7">Cooldown timer</string>
   <string name="ui_14d9a90bface">BTN_Y</string>
   <string name="ui_14e30cd163c7">GET</string>
@@ -731,7 +736,9 @@
   <string name="ui_1c7d94bea04a">Custom watermark</string>
   <string name="ui_1cc1d19f0ed9">ZKM_FAN|</string>
   <string name="ui_1cd874bf031f">android: </string>
+  <string name="ui_1d1db76266f4">OriginOS blocks this with Shizuku; Root is needed.</string>
   <string name="ui_1d6070a5b950">On • device does not report display modes</string>
+  <string name="ui_1d6e8dde460c">Tap where the combo should press, in order. Tap a number to remove it.</string>
   <string name="ui_1dc83f605edf">Monitoring</string>
   <string name="ui_1df55287c5b7">GAMESPACE</string>
   <string name="ui_1e78eea63bea">\( -name measured_fps -o -name fps \) 2&gt;/dev/null</string>
@@ -792,9 +799,11 @@ access</string>
   <string name="ui_323e41792751">HD</string>
   <string name="ui_324e8b98410e">ECO</string>
   <string name="ui_32c10ac3b3bd">Bounds for</string>
+  <string name="ui_330cffd830ef">Edit taps</string>
   <string name="ui_3321acfbcffd">Service disabled</string>
   <string name="ui_3345eb239b4c">Ultra Smooth</string>
   <string name="ui_334f89e4a425">UNUSED_PARAMETER</string>
+  <string name="ui_33c32fd58fdb">Swipe again to open</string>
   <string name="ui_343cd0ac847a">BIG</string>
   <string name="ui_345545f7ab2b">Filter applied, but restore failed. Check permission and reset color settings.</string>
   <string name="ui_345a01ff029c">GameSpace-ShizukuProv</string>
@@ -816,11 +825,13 @@ access</string>
   <string name="ui_38c13724c56f">Floating timer you can drag anywhere</string>
   <string name="ui_38d96da6e8b2">Scanning…</string>
   <string name="ui_3933b1802161">Bio</string>
+  <string name="ui_3937fd7db868">Shares a report with your phone, Android version, app version and access mode (no game names, no notification text). Send it to Telegram or GitHub and add what went wrong.</string>
   <string name="ui_394fa9cde5a7">none recorded</string>
   <string name="ui_39b7cdd5df9a">ZKMRA </string>
   <string name="ui_3a0e5054eac8">TEST FILTER (2 SEC)</string>
   <string name="ui_3a5da5cc8376">Unable to open app</string>
   <string name="ui_3a656920cb56">MHz</string>
+  <string name="ui_3a6f535fb927">Peripheral connection popup shows controller, joystick and mouse connection messages during games. Play-time reminder enables the existing hourly reminder. Session recap after playing shows playtime, FPS, temperature and battery usage when you leave a game, with sharing. Weekly report enables the Monday notification; the full report is in Game Achievements. Each option toggles on its own.</string>
   <string name="ui_3a9dfa58df63">Colour</string>
   <string name="ui_3aa442099007">Customization</string>
   <string name="ui_3ad3031f5503">UTF-8</string>
@@ -855,6 +866,7 @@ access</string>
   <string name="ui_43fd2b1f43d0">Swipe wheel gain</string>
   <string name="ui_44312bc49b58">Backup saved.</string>
   <string name="ui_4441dbfa223f">Save as file</string>
+  <string name="ui_44510d767494">Neon hexagon platform and a rising logo cube. Lightest Energy Cube</string>
   <string name="ui_4455d607261d">STOPWATCH · COOLDOWN TIMER</string>
   <string name="ui_44cb005ee2e6">Root</string>
   <string name="ui_44d22295b67c">System access</string>
@@ -904,9 +916,11 @@ access</string>
   <string name="ui_5291937cb0f1">) || line.contains(</string>
   <string name="ui_52a724053c60">Global defaults shared with Explore and Control Panel. A custom game profile overrides these defaults; choose Use global defaults in that profile to inherit again.</string>
   <string name="ui_52ad93464151">getevent -lp 2&gt;&amp;1</string>
+  <string name="ui_52ae7808695a">Energy Cube v6</string>
   <string name="ui_52b38462d43e"> -le </string>
   <string name="ui_5316bec7bd88">Diagnostics &amp; About</string>
   <string name="ui_534a21b2c137">ENABLE SERVICE</string>
+  <string name="ui_53de38dec81e">Report a problem</string>
   <string name="ui_546def6bde2d">started: </string>
   <string name="ui_5473fb607bee">Video watermark</string>
   <string name="ui_5474eef8d0f1">Working…</string>
@@ -956,6 +970,7 @@ access</string>
   <string name="ui_5eedb5a5d723">Axeron (root)</string>
   <string name="ui_5f123d9d3719">Game start animation</string>
   <string name="ui_5f34104e4823">Battery optimization exempt</string>
+  <string name="ui_5f5659c9284b">Shares a report with your phone, Android version, app version and access mode. Add what went wrong.</string>
   <string name="ui_5f5c32183cd6">In-game swipe center Y</string>
   <string name="ui_5f6889f38a2f">pm trim-caches 2G &gt;/dev/null 2&gt;&amp;1; echo ZKMOK</string>
   <string name="ui_5f83b81ee1c7">Enable Game Space</string>
@@ -966,6 +981,7 @@ access</string>
   <string name="ui_61bead34c838">Game overlay panel</string>
   <string name="ui_61de8cddcb27">Input failed. Check shell access and ROM support.</string>
   <string name="ui_62026a42b239">Granted</string>
+  <string name="ui_6263baafaa24">Red core in a glass shell on the colour sweep dial</string>
   <string name="ui_62e9f7cc80cb">ZKMNEXT  /  EXPLORE</string>
   <string name="ui_638e249f4a15">Filter</string>
   <string name="ui_63e39794f7d5">Earned</string>
@@ -1080,6 +1096,7 @@ access</string>
   <string name="ui_823f1613ed84">Record each pull manually. Counts are saved locally per game; this does not read gacha results, change odds, or make automatic purchases.</string>
   <string name="ui_831b933f79e5">Dark · HP</string>
   <string name="ui_8374c5364b55">latency: </string>
+  <string name="ui_83b12c2216ef">Clear</string>
   <string name="ui_840b06371fbd">SCAN DEVICE NODES</string>
   <string name="ui_848198c44f0e">ALL TIME</string>
   <string name="ui_84b99c887fb9">Brightness lock and refresh-rate limits need Root or granted Shizuku/Axeron access. Device ROM support varies.</string>
@@ -1134,6 +1151,7 @@ access</string>
   <string name="ui_94affa8be5f5">NavigationBar</string>
   <string name="ui_94dca775a36f">Use Do Not Disturb permission when a game starts</string>
   <string name="ui_959152e78e26">ENHANCED COLOR</string>
+  <string name="ui_962363bf550d">Energy Cube v5</string>
   <string name="ui_965f6a5e4629">LIVE PREVIEW · </string>
   <string name="ui_968060c87247">BTN_EAST</string>
   <string name="ui_968f582afdf5">Action tool: open it to configure and run the feature. Hardware-dependent operations report the detected capability instead of pretending to work.</string>
@@ -1192,6 +1210,7 @@ access</string>
   <string name="ui_a76e13b98392">Restore</string>
   <string name="ui_a7f173cdaae4">Wallpaper</string>
   <string name="ui_a814b8d5158f">All Game Assist tools stopped.</string>
+  <string name="ui_a8283ade3185">Undo</string>
   <string name="ui_a83af2f7681f">, 0)} pull</string>
   <string name="ui_a89c88c5ff1c">ZKMNEXT GameSpace diagnostic report</string>
   <string name="ui_a9aba613ae7d">dump empty, re-enabling</string>
@@ -1234,12 +1253,14 @@ access</string>
   <string name="ui_b5a02609330c">Game active: change preset; it applies on the next detector tick.</string>
   <string name="ui_b5cf01f4bfa4">Plugin, Root &amp; Shizuku</string>
   <string name="ui_b5e5ff609a98">Choose in the app. Your choice is saved for the next launch.</string>
+  <string name="ui_b601f4e650d4">CPU temperature</string>
   <string name="ui_b6669b2736ef">These effects light the Game Space console UI. Physical rear LEDs require device-specific OEM support.</string>
   <string name="ui_b6bd0af76db2">Open usage access settings</string>
   <string name="ui_b6f422ce77a9">Open Shizuku</string>
   <string name="ui_b72387e8e0ae">Adjusts screen saturation through the existing backend. Does not change textures, render resolution, HDR, or add image enhancement hardware. Select Normal to restore; colors return to neutral when the session ends.</string>
   <string name="ui_b764cdc0eab7">Unknown</string>
   <string name="ui_b7ec8031482c">Search app or package</string>
+  <string name="ui_b89edc480666">Temperature (°C)</string>
   <string name="ui_b89f681a018e">taskfps: </string>
   <string name="ui_b8bcd45ac095">User-Agent</string>
   <string name="ui_b936e1174ae2">BARRAGE</string>
@@ -1288,6 +1309,7 @@ access</string>
   <string name="ui_c4adc18a9e5e">AppWindowToken</string>
   <string name="ui_c4cd17fcdd74">Anti disturbance</string>
   <string name="ui_c4ce3c7ad82c">RIGHT</string>
+  <string name="ui_c4f79353c056">Tap + to record, or Tap combo to place several taps that one press fires in order. Tick a macro to put its own circle on the game; tick several for several circles. Tap a circle to run it, drag it anywhere, press and hold it to bring the bar back. Tap the pencil to rename, re-record or delete.</string>
   <string name="ui_c4fba522ea23">System access is not connected</string>
   <string name="ui_c50b585ea59f">Each bar shows total session time in a 7-day group, oldest to newest. The last group may be shorter.</string>
   <string name="ui_c537b84a9543">, s.endX.toDouble()).put(</string>
@@ -1296,6 +1318,7 @@ access</string>
   <string name="ui_c668df228ae0">DEPRECATION</string>
   <string name="ui_c66f4a6c8e81">GS_</string>
   <string name="ui_c6b8c74fcd7f">} connected.</string>
+  <string name="ui_c6db1ee849df">Floating Window on this phone needs Shizuku, Axeron or Root (the ROM has no built-in floating window). Connect access in Access settings. The app opens normally for now.</string>
   <string name="ui_c70fbbbe0626">SurfaceFlinger 1013</string>
   <string name="ui_c72289da4151"> -gt </string>
   <string name="ui_c72cfefc6d2d">DYN</string>
@@ -1314,6 +1337,7 @@ access</string>
   <string name="ui_ca4c59085d09">, false, accent) { scope.launch { withContext(Dispatchers.IO) { MacroRecorderEngine.clear(ctx) }; steps = emptyList(); active = false; status = </string>
   <string name="ui_ca74fc41fc25">ActivityRecord</string>
   <string name="ui_ca8e826d9c2e">Avatar</string>
+  <string name="ui_cb129306bc6f">Gap</string>
   <string name="ui_cb33a92c166c">ADB shell busy (Axeron)</string>
   <string name="ui_cb42a3895b28">NEEDS ROOT</string>
   <string name="ui_cb5a4c460d9f">cpu </string>
@@ -1327,12 +1351,14 @@ access</string>
   <string name="ui_ce5ec636ccb9">Explore theme</string>
   <string name="ui_ce9d01aedab0">CONNECTED DEVICES</string>
   <string name="ui_cec3a9b89b2e">Data</string>
+  <string name="ui_cef136a20ab6">Energy Cube v4 Lite</string>
   <string name="ui_cf8fc97ea717">Unable to show overlay.</string>
   <string name="ui_cfce9e12e76b">If a game control becomes hard to tap, reduce the range or use Disable edge protection in the session notification.</string>
   <string name="ui_d04e67096122">Protected touch areas</string>
   <string name="ui_d089451c0cb6">
 !!! recorder error: </string>
   <string name="ui_d0afc3591555">Red–green</string>
+  <string name="ui_d0eabd41f0b8">Caps the frame rate the game may run at. Lower means less heat and battery use. Needs ROM support; a forced refresh rate (e.g. 120 Hz) or the game's own FPS setting can override it, so check with the FPS overlay.</string>
   <string name="ui_d0eb1d440e9d">Axeron exec failed</string>
   <string name="ui_d1222ae4d1c9">CPU (load • frequency)</string>
   <string name="ui_d1232d0257e6">First launch</string>
@@ -1342,12 +1368,14 @@ access</string>
   <string name="ui_d3540277a0b0">Color command accepted. Check the result on screen.</string>
   <string name="ui_d35dedb6293f">Card Draw</string>
   <string name="ui_d3a8a299660b">Clear logs</string>
+  <string name="ui_d3b4288619b1">CPU usage and frequency per cluster, battery and CPU temperature are recorded. CPU cycles, DDR rate, CPU instructions and thread statistics are not.</string>
   <string name="ui_d3ecdd5b0f13">Competitive key</string>
   <string name="ui_d431f89cc22a">needs Android 13+</string>
   <string name="ui_d45b3383faf6">DOWN</string>
   <string name="ui_d45f5a3a0c8c">Game overlay</string>
   <string name="ui_d461a493a375">Automatic</string>
   <string name="ui_d476137ddc1d">No controllable fan node was exposed by this kernel. External BLE coolers need their own protocol/driver.</string>
+  <string name="ui_d47a5b2e3dd7">Messages, reminders and reports</string>
   <string name="ui_d486d6c02f81">Connected · permission granted</string>
   <string name="ui_d486dfbd5fb5">Green</string>
   <string name="ui_d4aa0814b55e">A dedicated competitive key requires supported device hardware and its OEM service. No compatible integration is bundled with this app.</string>
@@ -1393,6 +1421,7 @@ access</string>
   <string name="ui_dfffde52222d">SCOUT MODE</string>
   <string name="ui_e11e72f5e09d">Collapse section</string>
   <string name="ui_e120d95c4922">  __none__) :;;</string>
+  <string name="ui_e1701ebdfe50">Send it to Telegram or GitHub with your phone, version and access mode.</string>
   <string name="ui_e1762b55fd50">Edge protection and recording watermark</string>
   <string name="ui_e1cfbec9e4bf">, false)}</string>
   <string name="ui_e212e820ed40">No active Shizuku/Axeron grant was detected. Check the selected access mode and server status.</string>
@@ -1420,6 +1449,7 @@ access</string>
   <string name="ui_ea8a58cd52d8">} (load • frequency)</string>
   <string name="ui_ead4f70a6fdb">Stop all</string>
   <string name="ui_eb46702054ff">Not sampled</string>
+  <string name="ui_eb999d1d44ba">Neon wire cube, white-hot core and comet orbits</string>
   <string name="ui_ebc655740297">Target tap Y</string>
   <string name="ui_ec17f7aa7383">Local visual trigger · image matching</string>
   <string name="ui_ec55182579cd">Change profile photo</string>
@@ -1460,6 +1490,7 @@ shell: </string>
   <string name="ui_f4cb21f891ed">Add a game to write notes.</string>
   <string name="ui_f4ccae29e1bb">Running</string>
   <string name="ui_f535cc1d0b6f">Global defaults shared with Game Center and Explore.</string>
+  <string name="ui_f548dad8494a">Share report</string>
   <string name="ui_f57f9a0a26bd">SYSTEM GESTURES</string>
   <string name="ui_f6f4688ff23d">Send</string>
   <string name="ui_f71587867a1e">ZKM</string>
@@ -1482,6 +1513,7 @@ shell: </string>
   <string name="ui_fe39f3cdd983">Do not disturb</string>
   <string name="ui_fec128d5247e">OPENGL</string>
   <string name="ui_fece8604a2c2">Game settings</string>
+  <string name="ui_ff4844568633">Could not open sharing. Use Copy report instead.</string>
   <string name="ui_ffe2608c3e07">CPU, GPU, temperature, RAM, and storage</string>
   <string name="ui_ffedb1c8424a">Copy report</string>
   <string name="ui_a4fe65264ef7">Language</string>

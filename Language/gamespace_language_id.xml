@@ -3,11 +3,11 @@
     language="Bahasa Indonesia"
     locale="id"
     country="Indonesia"
-    translator="Codex"
+    translator="Codex, ZuanVFX02"
     description="Paket Bahasa Indonesia untuk ZKMNEXT GameSpace. Template Inggris oleh ZuanVFX02."
-    app_version="1.5.0"
-    version="1">
-  <!-- Pertahankan semua nama entri dan placeholder, misalnya %1$s, %2$d, dan %%. -->
+    app_version="1.5.3"
+    version="2">
+  <!-- Keep every string name and placeholder (%1$s, %2$d, %%) exactly as in en.xml. -->
   <string name="app_name">GameSpace</string>
   <string name="desc_gamespace">Mode game, panel overlay, statistik live, crosshair, dan profil per game</string>
   <string name="ext_gamespace">Game Space</string>
@@ -35,6 +35,8 @@
   <string name="gs_defaults_title">Profil bawaan</string>
   <string name="gs_dock_color_accent">Aksen</string>
   <string name="gs_dock_color_white">Putih</string>
+  <string name="gs_dock_open_tap">Tap sekali</string>
+  <string name="gs_dock_open_swipe2">Swipe dua kali</string>
   <string name="gs_edge_both">Keduanya</string>
   <string name="gs_edge_left">Kiri</string>
   <string name="gs_edge_right">Kanan</string>
@@ -86,7 +88,7 @@
   <string name="gs_hh_time">WAKTU %1$s</string>
   <string name="gs_hub_bright">Kunci terang</string>
   <string name="gs_hub_bypass">Bypass</string>
-  <string name="gs_hub_card_counter">Counter</string>
+  <string name="gs_hub_card_counter">Penghitung</string>
   <string name="gs_hub_card_cross">Crosshair</string>
   <string name="gs_hub_card_dock">Posisi dock</string>
   <string name="gs_hub_card_perf">Performa</string>
@@ -116,7 +118,7 @@
   <string name="gs_hub_rotation">Kunci rotasi</string>
   <string name="gs_hub_saturation">Saturasi</string>
   <string name="gs_hub_screen_rec">Rekam layar</string>
-  <string name="gs_hub_shot">Screenshot</string>
+  <string name="gs_hub_shot">Tangkapan layar</string>
   <string name="gs_hub_snap">Super Snap</string>
   <string name="gs_hub_stopwatch">Stopwatch</string>
   <string name="gs_hub_title">ENERGY CUBE</string>
@@ -126,6 +128,7 @@
   <string name="gs_look_accent">Aksen</string>
   <string name="gs_look_autohide">Tutup panel otomatis</string>
   <string name="gs_look_dock_color">Warna dock</string>
+  <string name="gs_look_dock_open">Buka dock dengan</string>
   <string name="gs_look_edge">Sisi dock</string>
   <string name="gs_look_style">Gaya overlay</string>
   <string name="gs_look_title">Tampilan panel</string>
@@ -193,6 +196,7 @@
   <string name="gs_status_playing">Sedang main %1$s</string>
   <string name="gs_status_starting">Memulai…</string>
   <string name="gs_status_watching">Memantau game</string>
+  <string name="gs_status_watching_backend">Mengawasi game kamu (latar ringan)</string>
   <string name="gs_style_compact">Panel Compact</string>
   <string name="gs_style_cube">Energy Cube</string>
   <string name="gs_sw_off">Stopwatch mati</string>
@@ -247,9 +251,9 @@
   <string name="gsx_cm_max">Frekuensi maksimum</string>
   <string name="gsx_cm_min">Frekuensi minimum</string>
   <string name="gsx_cm_need_root">Batas frekuensi dan governor perlu akses Root agar bisa diterapkan ke kernel. Tanpa Root, nilainya hanya disimpan.</string>
-  <string name="gsx_cm_reset">Reset mode</string>
+  <string name="gsx_cm_reset">Atur ulang mode</string>
   <string name="gsx_cm_sub">CPU, GPU, dan governor per mode</string>
-  <string name="gsx_cm_title">Custom Mode</string>
+  <string name="gsx_cm_title">Mode Kustom</string>
   <string name="gsx_cm_was_reset">Mode kembali ke pengaturan bawaan</string>
   <string name="gsx_cool_auto">Proteksi Suhu Adaptif</string>
   <string name="gsx_cool_auto_desc">Turunkan profil (Performance → Balance → Eco) saat HP mulai panas</string>
@@ -262,11 +266,11 @@
   <string name="gsx_cool_note">Kipas eksternal tidak bisa dikontrol dari aplikasi. Pengaturan proteksi suhu per mode sudah dihapus.</string>
   <string name="gsx_cool_off">Mati</string>
   <string name="gsx_cp_audio">Audio</string>
-  <string name="gsx_cp_audio_bass">Bass Explosive</string>
-  <string name="gsx_cp_audio_footstep">Footstep Clarity</string>
+  <string name="gsx_cp_audio_bass">Bass Menggelegar</string>
+  <string name="gsx_cp_audio_footstep">Suara Langkah Jelas</string>
   <string name="gsx_cp_audio_mode">Profil suara gaming</string>
-  <string name="gsx_cp_audio_standard">Standard Balance</string>
-  <string name="gsx_cp_audio_voice">Voice Priority</string>
+  <string name="gsx_cp_audio_standard">Seimbang Standar</string>
+  <string name="gsx_cp_audio_voice">Prioritas Suara</string>
   <string name="gsx_cp_customize">Kustomisasi mode</string>
   <string name="gsx_cp_func">Fitur</string>
   <string name="gsx_cp_global">Profil global</string>
@@ -291,7 +295,7 @@
   <string name="gsx_ct_network">Jaringan</string>
   <string name="gsx_ct_nogames">Belum ada game</string>
   <string name="gsx_ct_playtime">Waktu main</string>
-  <string name="gsx_ct_rank">Rank</string>
+  <string name="gsx_ct_rank">Peringkat</string>
   <string name="gsx_ct_sub">WAKTU MAIN · RANK · PENGATURAN</string>
   <string name="gsx_ct_tip">Jaga kesehatan dan main secukupnya.</string>
   <string name="gsx_ct_title">Game Center</string>
@@ -322,7 +326,7 @@
   <string name="gsx_eq_sub">Equalizer audio global</string>
   <string name="gsx_eq_switch">Equalizer</string>
   <string name="gsx_eq_switch_d">Tanpa Root. Diterapkan lagi setiap game dimulai</string>
-  <string name="gsx_eq_title">Sound Equalizer</string>
+  <string name="gsx_eq_title">Equalizer Suara</string>
   <string name="gsx_eq_unsupported">Perangkat ini tidak menyediakan equalizer global.</string>
   <string name="gsx_fn_back">Durasi rekam ke belakang</string>
   <string name="gsx_fn_note">Kualitas rekaman menentukan bitrate (SD 6 Mbps, HD 16 Mbps). Shortcut menampilkan atau menyembunyikan tombol di Energy Cube. Rekam ke belakang atau setelah kejadian perlu buffer yang terus berjalan dan belum didukung.</string>
@@ -353,7 +357,7 @@
   <string name="gsx_genre_all">Semua game</string>
   <string name="gsx_genre_fps">FPS</string>
   <string name="gsx_genre_moba">MOBA</string>
-  <string name="gsx_gpu_aniso">Anisotropic filtering</string>
+  <string name="gsx_gpu_aniso">Filter anisotropik</string>
   <string name="gsx_gpu_b_max">Maks.</string>
   <string name="gsx_gpu_b_mid">Dinaikkan</string>
   <string name="gsx_gpu_boost">Frekuensi minimum GPU</string>
@@ -377,9 +381,9 @@
   <string name="gsx_help_6_t">Custom Mode dan Tools</string>
   <string name="gsx_help_7_d">Handheld adalah konsol landscape bergaya Mecha. Explore berupa satu layar scroll yang mengikuti gaya wallpaper. Keduanya memakai pengaturan yang sama. Ganti mode lewat pilihan di bagian atas.</string>
   <string name="gsx_help_7_t">Handheld atau Explore</string>
-  <string name="gsx_hub_card_custom">Custom Mode</string>
-  <string name="gsx_hub_card_root">Root Tools</string>
-  <string name="gsx_hub_card_shizuku">Shizuku Tools</string>
+  <string name="gsx_hub_card_custom">Mode Kustom</string>
+  <string name="gsx_hub_card_root">Alat Root</string>
+  <string name="gsx_hub_card_shizuku">Alat Shizuku</string>
   <string name="gsx_led_aurora">Aurora</string>
   <string name="gsx_led_auto">Otomatis</string>
   <string name="gsx_led_breathe">Bernapas</string>
@@ -403,8 +407,8 @@
   <string name="gsx_nav_home_title">Game Space</string>
   <string name="gsx_nav_settings">Pengaturan</string>
   <string name="gsx_nav_settings_title">Pengaturan</string>
-  <string name="gsx_nav_tools">Tools</string>
-  <string name="gsx_nav_tools_title">Tools</string>
+  <string name="gsx_nav_tools">Alat</string>
+  <string name="gsx_nav_tools_title">Alat</string>
   <string name="gsx_net_5g">Utamakan Wi-Fi 5 GHz</string>
   <string name="gsx_net_5g_desc">Pilih band yang lebih cepat jika tersedia</string>
   <string name="gsx_net_dual">Siapkan data seluler</string>
@@ -421,7 +425,7 @@
   <string name="gsx_nr_connection_ready_hint">Perintah tanpa Root tersedia selama sesi ini.</string>
   <string name="gsx_nr_fixed">Mode performa tetap (eksperimental)</string>
   <string name="gsx_nr_fixed_d">Minta layanan daya bawaan perangkat menjaga performa di mode Performance. Dukungan tergantung ROM. Mode ini dimatikan setelah game selesai.</string>
-  <string name="gsx_nr_gm">Performance Game Mode</string>
+  <string name="gsx_nr_gm">Mode Game Performa</string>
   <string name="gsx_nr_gm_d">Minta Android menjalankan game di Performance Game Mode (Android 12+). Berlaku untuk Dynamic dan Performance. Efeknya tergantung ROM dan game.</string>
   <string name="gsx_nr_grant_access">Beri akses</string>
   <string name="gsx_nr_keep">Selalu diizinkan</string>
@@ -447,7 +451,7 @@
   <string name="gsx_nr_rootonly_body">Batas frekuensi CPU/GPU, governor, prioritas proses, scheduler boost, storage read-ahead, dan swap perlu menulis ke file kernel. Shell ADB Shizuku tidak bisa mengubahnya kecuali Shizuku berjalan sebagai Root.</string>
   <string name="gsx_nr_rootonly_title">Perlu Root</string>
   <string name="gsx_nr_sub">Boost tanpa Root, dipulihkan setelah game selesai</string>
-  <string name="gsx_nr_title">Shizuku Tools</string>
+  <string name="gsx_nr_title">Alat Shizuku</string>
   <string name="gsx_pd_ai_trigger">Pencocokan gambar lokal mengirim satu ketukan setelah dua tangkapan cocok. Siapkan akses shell dan gambar referensi, lalu mulai tiap sesi secara manual. Fitur ini tidak mengenali objek.</string>
   <string name="gsx_pd_aim">Haluskan gerakan bidik kecil saat tombol tembak ditahan.</string>
   <string name="gsx_pd_aux">Tampilkan lingkaran putus-putus di sekitar hero untuk mengukur jarak. Merah di dalam untuk serangan, kuning di luar untuk skill. Geser dan ubah ukurannya, lalu centang Permanen supaya tetap tampil.</string>
@@ -475,38 +479,38 @@
   <string name="gsx_pl_enable_ready">Siap dipakai saat main</string>
   <string name="gsx_pl_sub">ALAT DALAM GAME</string>
   <string name="gsx_pl_supported">Game yang didukung:</string>
-  <string name="gsx_pl_title">Plugin Library</string>
-  <string name="gsx_pn_touch_data">Data Panel (CPS/MPM)</string>
+  <string name="gsx_pl_title">Pustaka Plugin</string>
+  <string name="gsx_pn_touch_data">Panel Data (CPS/MPM)</string>
   <string name="gsx_pd_touch_data">Lihat statistik sentuhan langsung saat main: rata-rata ketukan per detik (CPS) dan operasi multi-jari per menit (MPM). Perlu Root, Shizuku, atau Axeron. Hanya membaca sentuhan dari layar. Geser panel untuk pindah, atau ketuk Data Panel lagi untuk menutup.</string>
   <string name="gsx_pn_ai_trigger">AI Trigger</string>
-  <string name="gsx_pn_aim">Aiming Assist</string>
-  <string name="gsx_pn_aux">Auxiliary Line</string>
-  <string name="gsx_pn_carddraw">Card Draw Assist</string>
-  <string name="gsx_pn_chat">Chat Assist</string>
-  <string name="gsx_pn_data_panel">Data Panel</string>
-  <string name="gsx_pn_double">Double Tap Assist</string>
-  <string name="gsx_pn_equalizer">Sound Equalizer</string>
-  <string name="gsx_pn_fan">Fan Control</string>
-  <string name="gsx_pn_hold">Press and Hold Assist</string>
+  <string name="gsx_pn_aim">Bantuan Bidik</string>
+  <string name="gsx_pn_aux">Garis Bantu</string>
+  <string name="gsx_pn_carddraw">Bantuan Card Draw</string>
+  <string name="gsx_pn_chat">Bantuan Chat</string>
+  <string name="gsx_pn_data_panel">Panel Data</string>
+  <string name="gsx_pn_double">Bantuan Ketuk Ganda</string>
+  <string name="gsx_pn_equalizer">Equalizer Suara</string>
+  <string name="gsx_pn_fan">Kontrol Kipas</string>
+  <string name="gsx_pn_hold">Bantuan Tekan Tahan</string>
   <string name="gsx_pn_hunt">Hunt Mode</string>
   <string name="gsx_pn_keymap">Keymap</string>
   <string name="gsx_pd_keymap">Petakan tombol besar A–D di layar ke titik kecil a–d di area mana pun. Perlu Root, Shizuku, atau Axeron.</string>
-  <string name="gsx_pn_investigate">Investigate Mode</string>
-  <string name="gsx_pn_keypos">Touch Indicator</string>
-  <string name="gsx_pn_macro">Macro Recorder</string>
-  <string name="gsx_pn_picture_quality">Superior Pic Quality</string>
+  <string name="gsx_pn_investigate">Mode Investigasi</string>
+  <string name="gsx_pn_keypos">Indikator Sentuhan</string>
+  <string name="gsx_pn_macro">Perekam Macro</string>
+  <string name="gsx_pn_picture_quality">Kualitas Gambar Super</string>
   <string name="gsx_pn_scout">Scout Mode</string>
-  <string name="gsx_pn_screen_extraction">Screen Extraction</string>
-  <string name="gsx_pn_sensitivity_wheel">High-Sensitivity Wheels</string>
+  <string name="gsx_pn_screen_extraction">Ekstraksi Layar</string>
+  <string name="gsx_pn_sensitivity_wheel">Roda Sensitivitas Tinggi</string>
   <string name="gsx_pn_shoulder">Shoulder Trigger</string>
-  <string name="gsx_pn_stopwatch">Fast Stopwatch</string>
-  <string name="gsx_pn_vibrate">4D Vibrate</string>
+  <string name="gsx_pn_stopwatch">Stopwatch Cepat</string>
+  <string name="gsx_pn_vibrate">Getar 4D</string>
   <string name="gsx_pn_xgravity">X Gravity</string>
-  <string name="gsx_rank_0">Rookie</string>
+  <string name="gsx_rank_0">Pemula</string>
   <string name="gsx_rank_1">Veteran</string>
   <string name="gsx_rank_2">Elite</string>
   <string name="gsx_rank_3">Master</string>
-  <string name="gsx_rank_4">Legend</string>
+  <string name="gsx_rank_4">Legenda</string>
   <string name="gsx_rd_batt">Daya tahan baterai</string>
   <string name="gsx_rd_ctrl">Kontrol</string>
   <string name="gsx_rd_perf">Performa</string>
@@ -515,7 +519,7 @@
   <string name="gsx_rt_clean_now">Bersihkan memori sekarang</string>
   <string name="gsx_rt_cleaned">Selesai, %1$d MB dibebaskan</string>
   <string name="gsx_rt_failed">Memori gagal dibersihkan</string>
-  <string name="gsx_rt_io">Storage read-ahead</string>
+  <string name="gsx_rt_io">Read-ahead penyimpanan</string>
   <string name="gsx_rt_io_d">Naikkan read-ahead supaya loading level lebih cepat</string>
   <string name="gsx_rt_need_root">Boost ini perlu Root. Fitur tetap mati di mode Shizuku atau Basic.</string>
   <string name="gsx_rt_note">Setiap perubahan dicatat dan dikembalikan setelah sesi berakhir. Dukungan kipas, touch sampling, dan fitur hardware lainnya tergantung perangkat dan tidak diatur di sini.</string>
@@ -531,7 +535,7 @@
   <string name="gsx_rt_sub">Boost tingkat sistem, dipulihkan setelah game selesai</string>
   <string name="gsx_rt_swap">Kurangi penggunaan swap</string>
   <string name="gsx_rt_swap_d">Atur swappiness ke 20 supaya game tetap di RAM</string>
-  <string name="gsx_rt_title">Root Tools</string>
+  <string name="gsx_rt_title">Alat Root</string>
   <string name="gsx_sat_failed">ROM ini menolak perubahan saturasi</string>
   <string name="gsx_sat_level">Level: %1$d%%</string>
   <string name="gsx_sat_need">Saturasi perlu Root, atau Shizuku/Axeron dengan izin akses.</string>
@@ -556,12 +560,12 @@
   <string name="gsx_sb_control_short">Kontrol</string>
   <string name="gsx_sb_core">Core Reactor</string>
   <string name="gsx_sb_core_hint">Ketuk untuk ganti mode CPU</string>
-  <string name="gsx_sb_custom">Custom Mode</string>
+  <string name="gsx_sb_custom">Mode Kustom</string>
   <string name="gsx_sb_library">Koleksi game</string>
   <string name="gsx_sb_library_sub">Tambahkan game ke konsol</string>
-  <string name="gsx_sb_plugins">Plugin Library</string>
+  <string name="gsx_sb_plugins">Pustaka Plugin</string>
   <string name="gsx_sb_plugins_sub">Alat bantu saat main</string>
-  <string name="gsx_sb_root">Root Tools</string>
+  <string name="gsx_sb_root">Alat Root</string>
   <string name="gsx_sb_sub">Tempat mengatur plugin, statistik, dan suasana</string>
   <string name="gsx_sb_title">SUPER BASE</string>
   <string name="gsx_sh_auto">Otomatis</string>
@@ -669,7 +673,7 @@
   <string name="ui_09fe9a7c5caa">Notifikasi layar</string>
   <string name="ui_0a456b8af7ac">TES BACKEND INPUT</string>
   <string name="ui_0b14a3b738eb">tidak ada data (</string>
-  <string name="ui_0b3651c9edbb">Game Assist</string>
+  <string name="ui_0b3651c9edbb">Asisten Game</string>
   <string name="ui_0b92c0b1d568">jam: </string>
   <string name="ui_0c2dd1550123">HUNT MODE</string>
   <string name="ui_0c776257503b">Cegah sentuhan tak sengaja di tepi</string>
@@ -681,7 +685,7 @@
   <string name="ui_0dce27eedc35">Gagal menangkap layar. Cek izin dan dukungan ROM.</string>
   <string name="ui_0dfa9ed28882"> task=</string>
   <string name="ui_0e0fb94bce2b">ZKM_REC_PID=</string>
-  <string name="ui_0e35f6e9742e">Basic</string>
+  <string name="ui_0e35f6e9742e">Dasar</string>
   <string name="ui_0ee62722a64d">Geser lalu lepas untuk mengirim satu swipe ke target</string>
   <string name="ui_0eed341e15ea">DisplayOverlay</string>
   <string name="ui_0f0135a555ed">Pesan Barrage</string>
@@ -697,6 +701,7 @@
   <string name="ui_137e0f672082"> dp</string>
   <string name="ui_13c719cc64e6">Jam, FPS, trafik perangkat, baterai, durasi, dan suhu baterai</string>
   <string name="ui_146835ea0bc8">Respons terlalu besar</string>
+  <string name="ui_146fc09077c0">Tap combo</string>
   <string name="ui_147944a88be7">Timer cooldown</string>
   <string name="ui_14d9a90bface">BTN_Y</string>
   <string name="ui_14e30cd163c7">GET</string>
@@ -732,7 +737,9 @@
   <string name="ui_1c7d94bea04a">Watermark kustom</string>
   <string name="ui_1cc1d19f0ed9">ZKM_FAN|</string>
   <string name="ui_1cd874bf031f">android: </string>
+  <string name="ui_1d1db76266f4">OriginOS memblokir ini lewat Shizuku, perlu Root.</string>
   <string name="ui_1d6070a5b950">Aktif · perangkat tidak melaporkan mode tampilan</string>
+  <string name="ui_1d6e8dde460c">Tap bagian layar yang mau ditekan, berurutan. Tap angkanya untuk menghapus.</string>
   <string name="ui_1dc83f605edf">Pemantauan</string>
   <string name="ui_1df55287c5b7">GAMESPACE</string>
   <string name="ui_1e78eea63bea">\( -name measured_fps -o -name fps \) 2&gt;/dev/null</string>
@@ -793,9 +800,11 @@ ZKMNEXT</string>
   <string name="ui_323e41792751">HD</string>
   <string name="ui_324e8b98410e">ECO</string>
   <string name="ui_32c10ac3b3bd">Batas untuk</string>
+  <string name="ui_330cffd830ef">Edit titik tap</string>
   <string name="ui_3321acfbcffd">Layanan dinonaktifkan</string>
   <string name="ui_3345eb239b4c">Ultra Smooth</string>
   <string name="ui_334f89e4a425">UNUSED_PARAMETER</string>
+  <string name="ui_33c32fd58fdb">Swipe sekali lagi untuk membuka</string>
   <string name="ui_343cd0ac847a">BIG</string>
   <string name="ui_345545f7ab2b">Filter diterapkan, tapi gagal dikembalikan. Cek izin dan reset pengaturan warna.</string>
   <string name="ui_345a01ff029c">GameSpace-ShizukuProv</string>
@@ -817,11 +826,13 @@ ZKMNEXT</string>
   <string name="ui_38c13724c56f">Timer mengambang yang bisa kamu geser ke mana saja</string>
   <string name="ui_38d96da6e8b2">Memindai…</string>
   <string name="ui_3933b1802161">Bio</string>
+  <string name="ui_3937fd7db868">Membagikan laporan berisi HP, versi Android, versi aplikasi dan mode akses (tanpa nama game dan isi notifikasi). Kirim ke Telegram atau GitHub lalu tulis masalahnya.</string>
   <string name="ui_394fa9cde5a7">belum ada catatan</string>
   <string name="ui_39b7cdd5df9a">ZKMRA </string>
   <string name="ui_3a0e5054eac8">TES FILTER (2 DETIK)</string>
   <string name="ui_3a5da5cc8376">Aplikasi tidak bisa dibuka</string>
   <string name="ui_3a656920cb56">MHz</string>
+  <string name="ui_3a6f535fb927">Popup koneksi perangkat menampilkan pesan koneksi controller, joystick dan mouse saat main. Pengingat waktu main menyalakan pengingat tiap jam. Ringkasan sesi menampilkan waktu main, FPS, suhu dan pemakaian baterai saat keluar dari game, bisa dibagikan. Laporan mingguan menyalakan notifikasi hari Senin, laporan lengkapnya ada di Game Achievements. Tiap opsi bisa dinyalakan sendiri-sendiri.</string>
   <string name="ui_3a9dfa58df63">Warna</string>
   <string name="ui_3aa442099007">Kustomisasi</string>
   <string name="ui_3ad3031f5503">UTF-8</string>
@@ -856,6 +867,7 @@ ZKMNEXT</string>
   <string name="ui_43fd2b1f43d0">Gain swipe wheel</string>
   <string name="ui_44312bc49b58">Backup disimpan.</string>
   <string name="ui_4441dbfa223f">Simpan sebagai file</string>
+  <string name="ui_44510d767494">Platform heksagon neon dan kubus logo yang naik. Energy Cube paling ringan</string>
   <string name="ui_4455d607261d">STOPWATCH · TIMER COOLDOWN</string>
   <string name="ui_44cb005ee2e6">Root</string>
   <string name="ui_44d22295b67c">Akses sistem</string>
@@ -905,17 +917,19 @@ ZKMNEXT</string>
   <string name="ui_5291937cb0f1">) || line.contains(</string>
   <string name="ui_52a724053c60">Pengaturan bawaan global dipakai bersama dengan Explore dan Panel kontrol. Profil game kustom bisa menggantinya. Pilih Pakai bawaan global di profil itu untuk mengikutinya lagi.</string>
   <string name="ui_52ad93464151">getevent -lp 2&gt;&amp;1</string>
+  <string name="ui_52ae7808695a">Energy Cube v6</string>
   <string name="ui_52b38462d43e"> -le </string>
   <string name="ui_5316bec7bd88">Diagnostik &amp; Tentang</string>
   <string name="ui_534a21b2c137">AKTIFKAN LAYANAN</string>
+  <string name="ui_53de38dec81e">Laporkan masalah</string>
   <string name="ui_546def6bde2d">started: </string>
   <string name="ui_5473fb607bee">Watermark video</string>
   <string name="ui_5474eef8d0f1">Memproses…</string>
-  <string name="ui_54a0e8c17ebb">Error</string>
+  <string name="ui_54a0e8c17ebb">Galat</string>
   <string name="ui_550947824bb8">Profil per game</string>
   <string name="ui_554258819ffb">Buka dulu game dari koleksi.</string>
   <string name="ui_55c53f9b83c3">Terapkan filter otomatis saat game berjalan</string>
-  <string name="ui_55cf0896a528">ZKMNEXT version</string>
+  <string name="ui_55cf0896a528">Versi ZKMNEXT</string>
   <string name="ui_55ddfafb53a6">Batas permintaan GitHub tercapai. Coba lagi nanti.</string>
   <string name="ui_5630c55e7f0e">Live · idle</string>
   <string name="ui_563d2d3f9f93">Pilih gambar kecil yang mudah dibedakan. Dua kecocokan berturut-turut mengirim satu ketukan. Gambar harus berubah dulu sebelum bisa memicu lagi. Pemeriksaan sekitar tiap 1,5 detik memakai pencocokan gambar, bukan pengenalan objek AI. Referensi dan koordinat tersimpan per game dan orientasi.</string>
@@ -957,6 +971,7 @@ ZKMNEXT</string>
   <string name="ui_5eedb5a5d723">Axeron (Root)</string>
   <string name="ui_5f123d9d3719">Animasi saat mulai game</string>
   <string name="ui_5f34104e4823">Dikecualikan dari optimasi baterai</string>
+  <string name="ui_5f5659c9284b">Membagikan laporan berisi HP, versi Android, versi aplikasi dan mode akses. Tambahkan apa yang salah.</string>
   <string name="ui_5f5c32183cd6">Titik tengah swipe dalam game, sumbu Y</string>
   <string name="ui_5f6889f38a2f">pm trim-caches 2G &gt;/dev/null 2&gt;&amp;1; echo ZKMOK</string>
   <string name="ui_5f83b81ee1c7">Aktifkan Game Space</string>
@@ -967,6 +982,7 @@ ZKMNEXT</string>
   <string name="ui_61bead34c838">Panel overlay game</string>
   <string name="ui_61de8cddcb27">Input gagal. Cek akses shell dan dukungan ROM.</string>
   <string name="ui_62026a42b239">Diizinkan</string>
+  <string name="ui_6263baafaa24">Inti merah dalam cangkang kaca di atas dial sapuan warna</string>
   <string name="ui_62e9f7cc80cb">ZKMNEXT  /  EXPLORE</string>
   <string name="ui_638e249f4a15">Filter</string>
   <string name="ui_63e39794f7d5">Didapat</string>
@@ -979,7 +995,7 @@ ZKMNEXT</string>
   <string name="ui_669ea7f8b460">Lokasi screenshot tidak bisa dibuka</string>
   <string name="ui_66cc390c1bcf">File itu tidak bisa dibaca.</string>
   <string name="ui_66fdc62cbc33">Pilih akses ADB atau Root di Pengaturan GameSpace</string>
-  <string name="ui_674509f4e035">Map physical EV_KEY trigger events</string>
+  <string name="ui_674509f4e035">Petakan event trigger EV_KEY fisik</string>
   <string name="ui_67a2e750734e">BTN_SOUTH</string>
   <string name="ui_67db654d9a57">Nonaktifkan Game Space</string>
   <string name="ui_68ba627891d4">soc: </string>
@@ -1037,7 +1053,7 @@ ZKMNEXT</string>
   <string name="ui_77466868ad0a">Preset warna layar · dukungan tergantung ROM</string>
   <string name="ui_777794058c73">Pilih avatar</string>
   <string name="ui_780f43668735">Tidak ada aplikasi yang cocok.</string>
-  <string name="ui_78212ea42d91">Quick Hide</string>
+  <string name="ui_78212ea42d91">Sembunyi Cepat</string>
   <string name="ui_784681c198a9">Statistik &amp; pencapaian</string>
   <string name="ui_78510045516f">Tidak tersedia di mode Basic</string>
   <string name="ui_788011833a5a">Notifikasi</string>
@@ -1081,6 +1097,7 @@ ZKMNEXT</string>
   <string name="ui_823f1613ed84">Catat tiap pull secara manual. Jumlah disimpan di perangkat untuk masing-masing game. Fitur ini tidak membaca hasil gacha, mengubah peluang, atau membeli otomatis.</string>
   <string name="ui_831b933f79e5">Gelap · HP</string>
   <string name="ui_8374c5364b55">latency: </string>
+  <string name="ui_83b12c2216ef">Hapus semua</string>
   <string name="ui_840b06371fbd">PINDAI NODE PERANGKAT</string>
   <string name="ui_848198c44f0e">SEPANJANG WAKTU</string>
   <string name="ui_84b99c887fb9">Kunci kecerahan dan batas refresh rate perlu Root atau izin Shizuku/Axeron. Dukungan tergantung ROM.</string>
@@ -1095,7 +1112,7 @@ ZKMNEXT</string>
   <string name="ui_8701c297a21e">Penyimpanan internal</string>
   <string name="ui_878bb9eac6cc">Landscape · 852 × 393</string>
   <string name="ui_8863347808ca">MATIKAN CROSSHAIR</string>
-  <string name="ui_889a08322a41">Wheel</string>
+  <string name="ui_889a08322a41">Roda</string>
   <string name="ui_88af50bf1fe8">}: layanan suhu sistem mungkin menimpanya.</string>
   <string name="ui_8932819311a1">Waktu main, pendinginan &amp; jaringan</string>
   <string name="ui_89713b9c9c1b">Terima</string>
@@ -1121,7 +1138,7 @@ ZKMNEXT</string>
   <string name="ui_9039bc6c0b3f">Intens</string>
   <string name="ui_905e07b7e027">Balas cepat</string>
   <string name="ui_905f0e57c5ac">Pilih akses yang tersedia di HP kamu. Mode standar bisa dipakai tanpa Root atau Shizuku.</string>
-  <string name="ui_90fade6fb78e">Mirror</string>
+  <string name="ui_90fade6fb78e">Cermin</string>
   <string name="ui_9140c626ce72"> ticks) ===
 </string>
   <string name="ui_918a6d50847d">Penyimpanan kosong</string>
@@ -1135,6 +1152,7 @@ ZKMNEXT</string>
   <string name="ui_94affa8be5f5">NavigationBar</string>
   <string name="ui_94dca775a36f">Pakai izin Jangan Ganggu saat game dimulai</string>
   <string name="ui_959152e78e26">WARNA DITINGKATKAN</string>
+  <string name="ui_962363bf550d">Energy Cube v5</string>
   <string name="ui_965f6a5e4629">PRATINJAU LIVE · </string>
   <string name="ui_968060c87247">BTN_EAST</string>
   <string name="ui_968f582afdf5">Buka menu alat ini untuk mengatur dan menjalankan fiturnya. Fitur yang bergantung hardware menampilkan dukungan yang benar-benar terdeteksi.</string>
@@ -1193,6 +1211,7 @@ ZKMNEXT</string>
   <string name="ui_a76e13b98392">Pulihkan</string>
   <string name="ui_a7f173cdaae4">Wallpaper</string>
   <string name="ui_a814b8d5158f">Semua tools Game Assist dihentikan.</string>
+  <string name="ui_a8283ade3185">Urungkan</string>
   <string name="ui_a83af2f7681f">, 0)} pull</string>
   <string name="ui_a89c88c5ff1c">ZKMNEXT GameSpace diagnostic report</string>
   <string name="ui_a9aba613ae7d">Dump kosong, mengaktifkan ulang</string>
@@ -1214,7 +1233,7 @@ ZKMNEXT</string>
   <string name="ui_af5ef6473693">Nama paket dalam profil game tidak valid.</string>
   <string name="ui_b08261da324a">source: </string>
   <string name="ui_b0a6e61ce5aa">Filter diterapkan dan berhasil dikembalikan</string>
-  <string name="ui_b0e595999afa">Gesture Monitor</string>
+  <string name="ui_b0e595999afa">Monitor Gestur</string>
   <string name="ui_b11380abfc78"> RUN_ANY_IN_BACKGROUND ignore &gt;/dev/null 2&gt;&amp;1 &amp;&amp; echo </string>
   <string name="ui_b159b7ee93a0">Tekan &amp; tahan</string>
   <string name="ui_b15f584799e6">UMUM</string>
@@ -1235,12 +1254,14 @@ ZKMNEXT</string>
   <string name="ui_b5a02609330c">Saat game aktif, preset baru diterapkan pada pemeriksaan berikutnya.</string>
   <string name="ui_b5cf01f4bfa4">Plugin, Root &amp; Shizuku</string>
   <string name="ui_b5e5ff609a98">Pilih di aplikasi. Pilihan disimpan untuk pemakaian berikutnya.</string>
+  <string name="ui_b601f4e650d4">Suhu CPU</string>
   <string name="ui_b6669b2736ef">Efek ini menerangi UI konsol Game Space. LED fisik di belakang HP perlu dukungan khusus dari vendor perangkat.</string>
   <string name="ui_b6bd0af76db2">Buka pengaturan akses penggunaan</string>
   <string name="ui_b6f422ce77a9">Buka Shizuku</string>
   <string name="ui_b72387e8e0ae">Saturasi diatur lewat backend yang ada. Tekstur, resolusi render, dan HDR tetap sama. Pilih Normal untuk mengembalikan warna. Warna kembali netral setelah sesi selesai.</string>
   <string name="ui_b764cdc0eab7">Tidak diketahui</string>
   <string name="ui_b7ec8031482c">Cari aplikasi atau nama paket</string>
+  <string name="ui_b89edc480666">Suhu (°C)</string>
   <string name="ui_b89f681a018e">taskfps: </string>
   <string name="ui_b8bcd45ac095">User-Agent</string>
   <string name="ui_b936e1174ae2">BARRAGE</string>
@@ -1256,7 +1277,7 @@ ZKMNEXT</string>
   <string name="ui_bc731ac58375">Shizuku / Axeron terhubung dan sudah diizinkan.</string>
   <string name="ui_bc89e4cdc9ee">Pengaturan layar</string>
   <string name="ui_bcd136ba7de0">, s.endY.toDouble()).put(</string>
-  <string name="ui_bceb98495bd5">Swipe wheel · gain 0.5–4×</string>
+  <string name="ui_bceb98495bd5">Roda geser · gain 0.5–4×</string>
   <string name="ui_bcf7d4808fba">Tulis balasan</string>
   <string name="ui_bdeae9680218"> s</string>
   <string name="ui_bdf2d9588030">50 jam</string>
@@ -1288,6 +1309,7 @@ ZKMNEXT</string>
   <string name="ui_c4adc18a9e5e">AppWindowToken</string>
   <string name="ui_c4cd17fcdd74">Cegah gangguan</string>
   <string name="ui_c4ce3c7ad82c">KANAN</string>
+  <string name="ui_c4f79353c056">Tap + untuk merekam, atau Tap combo untuk menaruh beberapa titik yang ditekan berurutan dengan sekali tekan. Centang macro untuk menaruh lingkarannya di game, centang beberapa untuk beberapa lingkaran. Tap lingkaran untuk menjalankan, geser ke mana saja, tahan untuk memunculkan bar lagi. Tap pensil untuk ganti nama, rekam ulang atau hapus.</string>
   <string name="ui_c4fba522ea23">Akses sistem belum terhubung</string>
   <string name="ui_c50b585ea59f">Setiap batang menunjukkan total waktu main dalam rentang 7 hari, dari terlama ke terbaru. Rentang terakhir bisa lebih pendek.</string>
   <string name="ui_c537b84a9543">, s.endX.toDouble()).put(</string>
@@ -1296,6 +1318,7 @@ ZKMNEXT</string>
   <string name="ui_c668df228ae0">DEPRECATION</string>
   <string name="ui_c66f4a6c8e81">GS_</string>
   <string name="ui_c6b8c74fcd7f">} connected.</string>
+  <string name="ui_c6db1ee849df">Floating Window di HP ini butuh Shizuku, Axeron atau Root (ROM tidak punya jendela mengambang bawaan). Sambungkan akses di Access settings. Untuk sekarang aplikasi dibuka seperti biasa.</string>
   <string name="ui_c70fbbbe0626">SurfaceFlinger 1013</string>
   <string name="ui_c72289da4151"> -gt </string>
   <string name="ui_c72cfefc6d2d">DYN</string>
@@ -1314,6 +1337,7 @@ ZKMNEXT</string>
   <string name="ui_ca4c59085d09">, false, accent) { scope.launch { withContext(Dispatchers.IO) { MacroRecorderEngine.clear(ctx) }; steps = emptyList(); active = false; status = </string>
   <string name="ui_ca74fc41fc25">ActivityRecord</string>
   <string name="ui_ca8e826d9c2e">Avatar</string>
+  <string name="ui_cb129306bc6f">Jeda</string>
   <string name="ui_cb33a92c166c">Shell ADB sibuk (Axeron)</string>
   <string name="ui_cb42a3895b28">PERLU ROOT</string>
   <string name="ui_cb5a4c460d9f">cpu </string>
@@ -1327,12 +1351,14 @@ ZKMNEXT</string>
   <string name="ui_ce5ec636ccb9">Tema Explore</string>
   <string name="ui_ce9d01aedab0">PERANGKAT TERHUBUNG</string>
   <string name="ui_cec3a9b89b2e">Data</string>
+  <string name="ui_cef136a20ab6">Energy Cube v4 Lite</string>
   <string name="ui_cf8fc97ea717">Overlay tidak bisa ditampilkan.</string>
   <string name="ui_cfce9e12e76b">Kalau kontrol game sulit disentuh, kurangi area proteksi atau pilih Matikan proteksi tepi di notifikasi sesi.</string>
   <string name="ui_d04e67096122">Area sentuh terlindungi</string>
   <string name="ui_d089451c0cb6">
 !!! recorder error: </string>
   <string name="ui_d0afc3591555">Merah–hijau</string>
+  <string name="ui_d0eabd41f0b8">Membatasi frame rate game. Lebih rendah berarti lebih adem dan hemat baterai. Butuh dukungan ROM. Refresh rate yang dipaksa (misalnya 120 Hz) atau pengaturan FPS di game bisa menimpanya, jadi cek dengan overlay FPS.</string>
   <string name="ui_d0eb1d440e9d">Perintah Axeron gagal</string>
   <string name="ui_d1222ae4d1c9">CPU (beban · frekuensi)</string>
   <string name="ui_d1232d0257e6">Pertama dibuka</string>
@@ -1342,12 +1368,14 @@ ZKMNEXT</string>
   <string name="ui_d3540277a0b0">Perintah warna diterima. Cek hasilnya di layar.</string>
   <string name="ui_d35dedb6293f">Card Draw</string>
   <string name="ui_d3a8a299660b">Hapus log</string>
+  <string name="ui_d3b4288619b1">Pemakaian dan frekuensi CPU per cluster serta suhu baterai dan CPU ikut direkam. CPU cycles, kecepatan DDR, instruksi CPU dan statistik thread belum direkam.</string>
   <string name="ui_d3ecdd5b0f13">Tombol kompetitif</string>
   <string name="ui_d431f89cc22a">perlu Android 13+</string>
   <string name="ui_d45b3383faf6">DOWN</string>
   <string name="ui_d45f5a3a0c8c">Overlay game</string>
   <string name="ui_d461a493a375">Otomatis</string>
   <string name="ui_d476137ddc1d">Kernel ini tidak menyediakan node kipas yang bisa dikontrol. Cooler BLE eksternal perlu protokol atau driver sendiri.</string>
+  <string name="ui_d47a5b2e3dd7">Pesan, pengingat dan laporan</string>
   <string name="ui_d486d6c02f81">Terhubung · izin diberikan</string>
   <string name="ui_d486dfbd5fb5">Hijau</string>
   <string name="ui_d4aa0814b55e">Tombol kompetitif khusus perlu hardware dan layanan vendor yang didukung. Belum ada integrasi yang cocok di aplikasi ini.</string>
@@ -1393,6 +1421,7 @@ ZKMNEXT</string>
   <string name="ui_dfffde52222d">SCOUT MODE</string>
   <string name="ui_e11e72f5e09d">Tutup bagian ini</string>
   <string name="ui_e120d95c4922">  __none__) :;;</string>
+  <string name="ui_e1701ebdfe50">Kirim ke Telegram atau GitHub beserta info HP, versi dan mode akses.</string>
   <string name="ui_e1762b55fd50">Anti-mistouch tepi dan watermark rekaman</string>
   <string name="ui_e1cfbec9e4bf">, false)}</string>
   <string name="ui_e212e820ed40">Izin Shizuku/Axeron aktif tidak terdeteksi. Cek mode akses yang dipilih dan status server.</string>
@@ -1406,12 +1435,12 @@ ZKMNEXT</string>
   <string name="ui_e5a5eeb190ed">MENGUJI…</string>
   <string name="ui_e63b6dae216f">Gelap · tablet</string>
   <string name="ui_e67e8a5558d0">Kembali ke kustomisasi</string>
-  <string name="ui_e694f2f82085">Aiming assist</string>
+  <string name="ui_e694f2f82085">Bantuan bidik</string>
   <string name="ui_e6aa61a84f61">Total waktu main</string>
   <string name="ui_e74368dc14b1">GPU tidak terdeteksi</string>
   <string name="ui_e772f78b46ef">Ketuk dua kali</string>
   <string name="ui_e779cc465a25">Gestur navigasi sistem mungkin diprioritaskan. Memblokir bilah status atau gestur di seluruh sistem perlu integrasi OEM.</string>
-  <string name="ui_e7ecfd0ed58c">Pic Quality</string>
+  <string name="ui_e7ecfd0ed58c">Kualitas Gambar</string>
   <string name="ui_e948a620b729">Tangkapan area game</string>
   <string name="ui_e9ceda273815">Terlalu panas</string>
   <string name="ui_ea2b8a878841">Latar</string>
@@ -1420,6 +1449,7 @@ ZKMNEXT</string>
   <string name="ui_ea8a58cd52d8">} (load • frequency)</string>
   <string name="ui_ead4f70a6fdb">Hentikan semua</string>
   <string name="ui_eb46702054ff">Belum diukur</string>
+  <string name="ui_eb999d1d44ba">Kubus kawat neon, inti putih membara dan orbit komet</string>
   <string name="ui_ebc655740297">Titik ketuk Y</string>
   <string name="ui_ec17f7aa7383">Trigger visual lokal · pencocokan gambar</string>
   <string name="ui_ec55182579cd">Ganti foto profil</string>
@@ -1460,6 +1490,7 @@ shell: </string>
   <string name="ui_f4cb21f891ed">Tambahkan game untuk menulis catatan.</string>
   <string name="ui_f4ccae29e1bb">Berjalan</string>
   <string name="ui_f535cc1d0b6f">Pengaturan global dipakai bersama oleh Game Center dan Explore.</string>
+  <string name="ui_f548dad8494a">Bagikan laporan</string>
   <string name="ui_f57f9a0a26bd">GESTUR SISTEM</string>
   <string name="ui_f6f4688ff23d">Kirim</string>
   <string name="ui_f71587867a1e">ZKM</string>
@@ -1482,6 +1513,7 @@ shell: </string>
   <string name="ui_fe39f3cdd983">Jangan Ganggu</string>
   <string name="ui_fec128d5247e">OPENGL</string>
   <string name="ui_fece8604a2c2">Pengaturan game</string>
+  <string name="ui_ff4844568633">Menu bagikan tidak bisa dibuka. Pakai Copy report saja.</string>
   <string name="ui_ffe2608c3e07">CPU, GPU, suhu, RAM, dan penyimpanan</string>
   <string name="ui_ffedb1c8424a">Salin laporan</string>
   <string name="ui_a4fe65264ef7">Bahasa</string>
@@ -1660,6 +1692,8 @@ di HP kamu</string>
   <string name="about_597dbcc3afd4">Pengelola</string>
   <string name="about_632bcc92f2cf">Berita dan pengumuman proyek</string>
   <string name="about_88b69e27d665">Belum ada kontributor lain di daftar.</string>
+  <string name="about_7ec5d6104aa2">Build CI resmi</string>
+  <string name="about_4a5720cf3701">Saluran resmi</string>
   <string name="about_aeb837104aad">Foto profil</string>
   <string name="about_5c7afa507141">Profil publik di GitHub diperbarui otomatis. Saat offline, yang tampil bisa berupa data tersimpan.</string>
   <string name="about_18a1b37ccce7">Perbarui profil</string>
@@ -1784,9 +1818,9 @@ di HP kamu</string>
   <string name="device_tools_v837_37">Tes event sensor</string>
   <string name="device_tools_v837_38">Bagikan</string>
   <string name="device_tools_v837_39">Hentikan tes sensor</string>
-  <string name="device_tools_v837_40">Swipe</string>
+  <string name="device_tools_v837_40">Geser</string>
   <string name="device_tools_v837_41">Ketuk</string>
-  <string name="device_tools_v837_42">Task Manager</string>
+  <string name="device_tools_v837_42">Pengelola Tugas</string>
   <string name="device_tools_v837_43">Tes giroskop</string>
   <string name="device_tools_v837_44">Durasi sentuh (ms)</string>
   <string name="device_tools_v837_45">X %</string>
@@ -1819,11 +1853,11 @@ di HP kamu</string>
   <string name="process_monitor_10">Jeda</string>
   <string name="process_monitor_12">Dijeda</string>
   <string name="process_monitor_13">Nama</string>
-  <string name="process_monitor_14">Reset layout</string>
+  <string name="process_monitor_14">Atur ulang tata letak</string>
   <string name="process_float_style_0">Proses</string>
   <string name="process_float_style_3">Ubah ukuran</string>
   <string name="process_dashboard_0">Perangkat</string>
-  <string name="process_dashboard_2">Process Manager</string>
+  <string name="process_dashboard_2">Pengelola Proses</string>
   <string name="process_dashboard_3">Snapshot proses</string>
   <string name="process_dashboard_4">proses diukur</string>
   <string name="process_dashboard_5">CPU tertinggi</string>
@@ -1871,7 +1905,7 @@ di HP kamu</string>
   <string name="explore_redesign_022">Atur aksi sentuh untuk tombol kontroler</string>
   <string name="explore_redesign_023">Cahaya konsol dan pengaturan visual yang didukung</string>
   <string name="explore_redesign_024">Aturan Custom Mode</string>
-  <string name="explore_redesign_025">Data &amp; backup</string>
+  <string name="explore_redesign_025">Data &amp; cadangan</string>
   <string name="explore_redesign_026">Overlay bidik bawaan</string>
   <string name="explore_redesign_027">Profil game bawaan. Pengaturan yang didukung bisa diatur per aplikasi. Pengaturan kernel dan otomatisasi dipakai bersama.</string>
   <string name="explore_redesign_028">Opsi rendering bawaan atau per aplikasi</string>
@@ -1929,7 +1963,7 @@ di HP kamu</string>
   <string name="explore_redesign_080">Tema, layout, dan mode layar</string>
   <string name="explore_redesign_081">Aturan Custom Mode yang aktif tampil di sini. Tweak kernel saat sesi dikelola engine lain. Hindari mengatur governor atau frekuensi yang saling bentrok.</string>
   <string name="explore_redesign_082">Ini backup lengkap. Pulihkan dari Pengaturan → Data &amp; backup.</string>
-  <string name="explore_redesign_083">Tools &amp; media</string>
+  <string name="explore_redesign_083">Alat &amp; media</string>
   <string name="explore_redesign_084">Pindahkan pengaturan aplikasi ini</string>
   <string name="explore_redesign_085">Atasi masalah</string>
   <string name="explore_redesign_086">Frame pacing overlay UI</string>
@@ -1971,10 +2005,10 @@ di HP kamu</string>
   <string name="explore_process_v8463_1">Urutkan menurut</string>
   <string name="explore_process_v8463_2">Tampilkan</string>
   <string name="explore_monitor_v8464_0">Overlay monitor</string>
-  <string name="explore_monitor_v8464_1">System Monitor</string>
+  <string name="explore_monitor_v8464_1">Monitor Sistem</string>
   <string name="explore_monitor_v8464_2">Mini Monitor</string>
-  <string name="explore_monitor_v8464_3">Thread Monitor</string>
-  <string name="explore_monitor_v8464_4">Temperature Monitor</string>
+  <string name="explore_monitor_v8464_3">Monitor Thread</string>
+  <string name="explore_monitor_v8464_4">Monitor Suhu</string>
   <string name="explore_monitor_v8464_5">Tekan dan tahan jendela monitor untuk menutupnya.</string>
   <string name="explore_monitor_v8464_6">Izinkan tampil di atas aplikasi lain untuk membuka overlay monitor.</string>
   <string name="explore_monitor_v8464_7">Overlay monitor gagal dibuka</string>
@@ -1987,7 +2021,7 @@ di HP kamu</string>
   <string name="cs_source_auto">Otomatis</string>
   <string name="cs_source_custom">Kustom</string>
   <string name="cs_by_user">Kamu</string>
-  <string name="cs_by_auto">Auto Mode</string>
+  <string name="cs_by_auto">Mode Otomatis</string>
   <string name="cs_by_thermal">Proteksi suhu</string>
   <string name="cs_picker_title">Sumber kontrol</string>
   <string name="cs_hint_default">Kamu memilih Eco, Balance, atau Performance dengan nilai bawaan. Aturan Auto Mode dan Kustom terkunci.</string>
@@ -2004,7 +2038,7 @@ di HP kamu</string>
   <string name="cs_global_desc">Selalu tersedia untuk semua sumber kontrol.</string>
   <string name="cs_adaptive_thermal">Proteksi Suhu Adaptif</string>
   <string name="cs_perf_lite">Performance Lite</string>
-  <string name="cs_auto_mode_title">Auto Mode</string>
+  <string name="cs_auto_mode_title">Mode Otomatis</string>
   <string name="cs_auto_desc">Saat game dimulai, pakai Performance atau Balance jika HP sudah hangat. Saat layar mati atau baterai rendah, pakai Eco. Di luar itu, pengaturan normal dikembalikan.</string>
   <string name="ui_cd30481769e3">Rentang kartu</string>
   <string name="ui_822bab8d41bc">Jumlah</string>
@@ -2213,7 +2247,7 @@ di HP kamu</string>
   <string name="tpl_2c6011e1e0f4">File tidak bisa dibuka</string>
   <string name="tpl_e290ff4ad0a4">Backup dipulihkan</string>
   <string name="tpl_b66b268e9635">Belum ada aplikasi</string>
-  <string name="tpl_b99bc04e46d1">App Templates</string>
+  <string name="tpl_b99bc04e46d1">Template Aplikasi</string>
   <string name="tpl_865095cff927">Template baru</string>
   <string name="tpl_db2483000d15">Tempel</string>
   <string name="tpl_c79f5fc5fa66">Template whitelist kamu</string>
@@ -2244,7 +2278,7 @@ di HP kamu</string>
   <string name="tpl_534518c897ab">Aplikasi yang juga ada di whitelist tetap berjalan. Whitelist selalu diprioritaskan.</string>
   <string name="tpl_1e32c6e13840">Ganti nama template</string>
   <string name="tpl_1085a13d11da">Template dan daftar aplikasinya dihapus dari HP ini.</string>
-  <string name="tpl_53c2ad308e41">Whitelist</string>
+  <string name="tpl_53c2ad308e41">Daftar putih</string>
   <string name="tpl_dbd9982ce4f5">Biarkan VPN tetap berjalan</string>
   <string name="tpl_c27f88117b0b">Aplikasi penyedia VPN, termasuk VPN game dan ping booster, tetap berjalan meski tidak ada di template</string>
   <string name="tpl_ffdd5ee8ce96">Biarkan aplikasi penting tetap berjalan</string>
@@ -2253,7 +2287,7 @@ di HP kamu</string>
   <string name="tpl_6ff257f50888">Bersihkan RAM saat mulai, Bersihkan sekarang, dan pengelola Dynamic melewati aplikasi di whitelist</string>
   <string name="tpl_63ed981b0844">Lindungi dari pembatas aplikasi latar</string>
   <string name="tpl_f6f5b432f25e">Pembatas aplikasi latar (Shizuku / Axeron) melewati aplikasi di whitelist</string>
-  <string name="tpl_7b2dd04c28ef">Blacklist</string>
+  <string name="tpl_7b2dd04c28ef">Daftar hitam</string>
   <string name="tpl_dfc7cf5fe60a">Tutup aplikasi blacklist saat game dimulai</string>
   <string name="tpl_1259d830ebf3">Perlu Root, Shizuku, atau Axeron</string>
   <string name="tpl_b62e95be0cb7">Paksa berhenti</string>
@@ -2261,7 +2295,7 @@ di HP kamu</string>
   <string name="tpl_d181574b25fc">Tutup proses latar saja</string>
   <string name="tpl_62030c79331c">Hanya proses yang sudah dianggap berjalan di latar oleh Android</string>
   <string name="tpl_7f40d818e144">Whitelist selalu diprioritaskan. Aplikasi di kedua daftar tetap berjalan. GameSpace dan game yang kamu buka selalu dilindungi.</string>
-  <string name="tpl_dd96994d01e7">Backup</string>
+  <string name="tpl_dd96994d01e7">Cadangan</string>
   <string name="tpl_50dcd741b8f1">Backup konfigurasi</string>
   <string name="tpl_58f175d3c002">Simpan semua template dan pengaturannya ke file .json</string>
   <string name="tpl_f7b595e780ff">Pulihkan konfigurasi</string>
@@ -2274,7 +2308,7 @@ di HP kamu</string>
   <string name="tpl_7c3148bf656a">Impor dari clipboard</string>
   <string name="tpl_d1327aa24155">Tempel kode template yang disalin dari chat</string>
   <string name="tpl_31eb9c46faaa">Template impor ditambahkan tanpa mengganti template kamu. Aplikasi yang belum terpasang tetap ada di daftar, tapi dilewati.</string>
-  <string name="tpl_44c57abd888a">Reset</string>
+  <string name="tpl_44c57abd888a">Atur ulang</string>
   <string name="tpl_1a94aefb1569">Hapus semua template</string>
   <string name="tpl_cd09cbdf8641">Hapus semua template?</string>
   <string name="tpl_846c2761ad7d">Semua template whitelist dan blacklist di HP ini akan dihapus. Pengaturan kembali ke bawaan. Backup dulu kalau masih dibutuhkan.</string>
@@ -2287,7 +2321,7 @@ di HP kamu</string>
   <string name="tpl_28e51d372980">Tambahkan ke punya saya</string>
   <string name="tpl_33ce417454bf">Memuat…</string>
   <string name="tpl_6b5084e42c07">Pilih aplikasi</string>
-  <string name="tpl_f25b700ed9f0">Templates</string>
+  <string name="tpl_f25b700ed9f0">Template</string>
   <string name="tpl_8851142da56f">Konfigurasi</string>
   <string name="tpl_2769af15404d">GameSpace membiarkan aplikasi whitelist tetap berjalan</string>
   <string name="tpl_62295161f2bc">Ketuk kategori</string>
@@ -2306,9 +2340,9 @@ di HP kamu</string>
   <string name="tpl_bce06414177f">Cari</string>
   <string name="tpl_6f3347fb1ce7">Semua aplikasi</string>
   <string name="tpl_c5b050ddcd31">Masukkan VPN, ping booster, dan aplikasi yang harus tetap berjalan ke whitelist. Masukkan aplikasi yang mau ditutup saat mulai game ke blacklist. Template bisa dibagikan.</string>
-  <string name="tpl_8984ef674c25">FPS Results</string>
+  <string name="tpl_8984ef674c25">Hasil FPS</string>
   <string name="tpl_2c240671e429">Riwayat sesi berisi FPS rata-rata, FPS rendah, dan suhu.</string>
-  <string name="tpl_22e1ccaa5f9a">GameSpace Album</string>
+  <string name="tpl_22e1ccaa5f9a">Album GameSpace</string>
   <string name="tpl_b2e989eb453b">Screenshot dan rekaman yang dibuat saat main.</string>
   <string name="tpl_3ee09072b266">FG (Framegen)</string>
   <string name="tpl_741882843caf">Frame generation x2–x6 untuk game Vulkan dan OpenGL ES.</string>
@@ -2328,7 +2362,7 @@ di HP kamu</string>
   <string name="tpl_8281c092ff11">Mode backend perlu Root, Shizuku, atau Axeron</string>
   <string name="tpl_4b80c2bf414a">Tampilkan ikon launcher dulu. Mode backend tidak punya notifikasi tetap untuk membuka ulang GameSpace</string>
   <string name="tpl_734fbe08a034">Whitelist · blacklist · bagikan</string>
-  <string name="tpl_8a59266a7ae4">App Templates, FPS Results, Album, FG</string>
+  <string name="tpl_8a59266a7ae4">Template Aplikasi, Hasil FPS, Album, FG</string>
   <string name="tpl_94073bed27be">Aktif secara bawaan dengan Root, Shizuku, atau Axeron. Cara kerjanya mirip KernelSU atau Magisk. Hanya daemon kecil yang berjalan di latar. Saat salah satu game dimulai, GameSpace terbuka dengan splash, panel, dan overlay. GameSpace ditutup lagi setelah game selesai. Paksa berhenti akan menghentikan aplikasi. Dengan Root, daemon juga berjalan saat boot.</string>
   <string name="tpl_754c4519140a">Menunggu Root, Shizuku, atau Axeron. Setelah aksesnya aktif, GameSpace menyiapkan daemon secara otomatis.</string>
 </resources>
