@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "languages": [
+    {
+      "file": "en.xml",
+      "language": "English",
+      "locale": "en",
+      "country": "International",
+      "translator": "ZuanVFX02",
+      "description": "Official English template. Translate this file to add your language.",
+      "app_version": "1.5.0",
+      "official": true,
+      "translated": 2300,
+      "total": 2300,
+      "bytes": 174678,
+      "sha256": "3959826222a8fccdab475424ce10d78d78341f92c7af8f5e4b71df900d36e7b7"
+    },
+    {
+      "file": "gamespace_language_id.xml",
+      "language": "Bahasa Indonesia",
+      "locale": "id",
+      "country": "Indonesia",
+      "translator": "Codex",
+      "description": "Paket Bahasa Indonesia untuk ZKMNEXT GameSpace. Template Inggris oleh ZuanVFX02.",
+      "app_version": "1.5.0",
+      "official": false,
+      "translated": 1840,
+      "total": 2300,
+      "bytes": 177025,
+      "sha256": "2d0d2047c2ee01a0af4784584974c33e27d9a78b0f4260cf1ace9dfe931f5a3a"
+    }
+  ]
+}
