@@ -1,0 +1,51 @@
+# Rebuilds Language/index.json whenever a file in Language/ changes, so a translation uploaded from the GitHub
+# website (phone or PC) shows up in the app's "Download languages" list without running anything by hand.
+name: Language index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Language/**"
+      - "tools/build_language_index.py"
+      - "tools/check_language.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: language-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check every language file
+        run: |
+          for f in Language/*.xml; do
+            [ "$f" = "Language/en.xml" ] && continue
+            python3 tools/check_language.py "$f"
+          done
+
+      - name: Build Language/index.json
+        run: python3 tools/build_language_index.py
+
+      - name: Commit index.json when it changed
+        run: |
+          git add Language/index.json
+          if git diff --cached --quiet; then
+            echo "Language/index.json is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Language/index.json"
+          git push
